@@ -1,0 +1,180 @@
+* { box-sizing: border-box }
+html { scroll-padding-top: 110px }
+body {
+  margin: auto;
+  width: min(1140px, 92%);
+  background: #f2f6fb;
+  color: #112342;
+  font: 16px/1.55 system-ui, sans-serif;
+}
+a { color: inherit; text-decoration: none; font-weight: 600 }
+a:hover { color: #1661cf }
+nav, header, #one, article, dl {
+  background: white;
+  border-radius: 28px;
+  box-shadow: 0 14px 38px -15px #19396430, 0 2px 5px #19396407;
+}
+nav {
+  position: sticky;
+  top: 12px;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: clamp(16px, 3vw, 42px);
+  border-radius: 50px;
+  padding: 10px 26px 10px 12px;
+  margin: 22px auto;
+  font-size: 15px;
+  background: #ffffffed;
+  backdrop-filter: blur(16px);
+}
+.logo {
+  margin-right: auto;
+  background: #102548;
+  color: #74f2e3;
+  padding: 8px;
+  border-radius: 50%;
+  text-align: center;
+  width: 46px;
+  font-size: 19px;
+  letter-spacing: -1px;
+}
+.social { font-size: 22px }
+nav a:nth-child(5) { margin-left: auto }
+.social + .social { margin-left: -10px }
+header {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: clamp(60px, 7vw, 90px) 6%;
+  background: radial-gradient(ellipse at 80% 55%, #104969, transparent 46%), linear-gradient(115deg,#0c1833,#102c58);
+  color: white;
+  font-size: clamp(18px, 2vw, 24px);
+}
+svg { position: absolute; right: 0; top: 0; width: 60%; height: 100%; z-index: -1 }
+h1,h2,h3,p,dl,dd { margin: 0 }
+h1 { font-size: clamp(44px, 7vw, 84px); letter-spacing: -.035em; line-height: 1.2; margin: 4px 0 12px }
+header p { color: #d3dff4 }
+.intro, h1 span { color: #71efe0 }
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 22px;
+  margin-top: 36px;
+  border-radius: 40px;
+  padding: 14px 24px;
+  background: #79f0df;
+  color: #092544;
+  font-size: 15px;
+}
+.button:hover { background: white }
+section { margin-top: 48px }
+#one { display: flex; align-items: center; gap: 5%; margin-top: 24px; padding: 38px 5% }
+#one div { border-left: 1px solid #dce4ef; padding-left: 5% }
+h2 { display: flex; align-items: center; gap: 15px; font-size: 30px; letter-spacing: -.045em }
+h2 i { background: #ddf8f5; color: #087975; padding: 14px; border-radius: 16px; font-size: 21px }
+h3 { font-size: 21px; letter-spacing: -.03em; line-height: 1.35 }
+section p, dd { color: #51627a }
+section p { margin-top: 9px }
+p i { color: #087975; margin-right: 5px }
+.grid, dl { margin-top: 22px }
+.grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 20px }
+article { padding: 14px 14px 26px; min-width: 0 }
+video,img { display: block; width: 100%; height: 250px; object-fit: contain; background: #eaf0f7; border-radius: 18px }
+article h3, article p, article a { margin-inline: 10px }
+article h3 { margin-top: 22px }
+article a { display: inline-block; margin-top: 14px; color: #135abb }
+dl { padding: 6px 4% }
+dl div { display: grid; grid-template-columns: 1fr auto; gap: 5px 16px; padding: 20px 0 }
+dl dd:first-of-type { color: #087975; font-weight: 600 }
+dl .summary { grid-column: 1 / -1; font-size: 15px }
+dl div + div { border-top: 1px solid #e4eaf2 }
+dt { font-weight: 600 }
+footer { display: flex; justify-content: center; gap: 32px; padding: 42px 0 }
+@media (max-width: 850px) {
+  #one { display: block }
+  dl div { grid-template-columns: 1fr }
+  #one div { border: none; padding: 20px 0 0 }
+  .grid { grid-template-columns: 1fr }
+  .social { display: none }
+  header { padding: 44px 6% 130px }
+  svg { width: 100%; height: 200px; top: auto; bottom: -34px }
+  nav { font-size: 13px; gap: 3vw; padding: 8px 4% 8px 8px }
+  .logo { width: 38px; font-size: 14px }
+  h2 { font-size: 26px }
+  #one { padding: 26px 6% }
+  dl { padding-inline: 6% }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth }
+  article, .button { transition: transform .22s }
+  article:hover, .button:hover { transform: translateY(-4px) }
+}
+
+/* Featured capstone */
+#uwi-tms {
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  gap: 4%;
+  align-items: center;
+  margin-top: 22px;
+  padding: clamp(22px, 3vw, 40px);
+  background: linear-gradient(120deg, #0c1934, #103858);
+  color: white;
+  transform: none;
+}
+.eyebrow { color: #79f0df; font-size: 12px; font-weight: 750; letter-spacing: .15em; text-transform: uppercase }
+#uwi-tms h3 { margin: 7px 0 0; font-size: clamp(28px, 3vw, 38px); letter-spacing: -.045em }
+#uwi-tms p { margin: 12px 0 0; color: #d6e2f3 }
+.tour { grid-column: 1 / -1; margin-top: 24px }
+#uwi-tms { row-gap: 0 }
+.tour details { border-top: 1px solid #ffffff36 }
+.tour summary { padding: 16px 0; cursor: pointer; font-weight: 650 }
+.tour summary::marker { color: #79f0df }
+.tour summary:hover, .gallery a:hover { color: #79f0df }
+.gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; padding-bottom: 20px }
+.gallery a { margin: 0; text-align: center; font-size: 14px; color: #e1edff }
+.gallery img { height: auto; aspect-ratio: 1.8; border-radius: 12px; margin-bottom: 8px; background: white }
+.tour details:last-child .gallery { grid-template-columns: repeat(4, 1fr); max-width: 760px; margin: auto }
+.tour details:last-child img { aspect-ratio: 0.46 }
+.demo { position: relative; min-width: 0 }
+.demo video { height: auto; aspect-ratio: 8/5; background: #050c19 }
+.demo video:not([controls]) { object-fit: cover }
+.demo button, dialog button {
+  cursor: pointer;
+  position: absolute;
+  border: none;
+  border-radius: 40px;
+  font: 650 15px system-ui;
+  background: #79f0df;
+  color: #092544;
+  box-shadow: 0 6px 30px #06132b66;
+}
+.demo button { inset: 0; margin: auto; width: max-content; height: 52px; padding: 0 22px }
+.demo button i { margin-right: 8px }
+.demo button:hover, dialog button:hover { background: white }
+dialog { border: 0; border-radius: 22px; padding: 16px; width: min(92%, 960px); color: #112342; text-align: center }
+dialog::backdrop { background: #06132bdb }
+dialog img { height: 74vh; background: white; margin-bottom: 12px }
+dialog button { right: 12px; top: 12px; width: 42px; height: 42px; font-size: 24px }
+@media (max-width: 900px) {
+  #uwi-tms { grid-template-columns: 1fr; gap: 24px }
+  .tour { margin: 0 }
+}
+
+.grade { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; font-weight: 600 }
+.grade strong { background: #ddf8f5; color: #076662; border-radius: 20px; padding: 4px 12px; font-size: 15px }
+.honors { list-style: none; padding: 0; margin: 16px 0 0; color: #405573 }
+.honors li { display: flex; align-items: baseline; gap: 10px; margin-top: 5px }
+.honors i { color: #087975 }
+.viewer-controls { display: flex; align-items: center; justify-content: space-between; gap: 10px; font-size: 14px }
+.viewer-controls button { position: static; flex: none; box-shadow: none }
+@media (max-width: 600px) {
+  dialog img { height: auto; max-height: 68dvh; border-radius: 6px }
+  dialog form { height: 46px }
+}
+
+@media (max-width: 600px) {
+  .gallery { grid-template-columns: 1fr }
+  .tour details:last-child .gallery { grid-template-columns: repeat(2, 1fr) }
+}

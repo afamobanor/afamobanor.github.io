@@ -1,127 +1,210 @@
-<!DOCTYPE HTML>
-<!--
-	Photon by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>Afam Obanor</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="is-preload">
+<!doctype html>
+<!-- Based on Photon by HTML5 UP | @ajlkn | html5up.net/license (CCA 3.0) -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Afam Obanor</title>
+  <link rel="stylesheet" href="assets/css/fontawesome-all.min.css">
+  <link rel="stylesheet" href="assets/css/portfolio.css">
+</head>
+<body>
+  <nav aria-label="Portfolio">
+    <a class="logo" href="#header" aria-label="Afam Obanor home">AO</a>
+    <a href="#one">Education</a>
+    <a href="#three">Projects</a>
+    <a href="#four">Experience</a>
+    <a class="social" href="https://github.com/afamobanor" aria-label="GitHub"><i class="fab fa-github"></i></a>
+    <a class="social" href="https://www.linkedin.com/in/afamobanor/" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+  </nav>
+  <main>
+    <header id="header">
+      <svg viewBox="0 0 700 480" aria-hidden="true" preserveAspectRatio="none">
+        <defs>
+          <linearGradient id="signal">
+            <stop stop-color="#568cff" stop-opacity="0"/>
+            <stop offset=".33" stop-color="#628aff"/>
+            <stop offset=".67" stop-color="#50f9ea"/>
+            <stop offset="1" stop-color="#51aaff"/>
+          </linearGradient>
+        </defs>
+        <g fill="none" stroke="url(#signal)" stroke-width="1.3"></g>
+      </svg>
+      <p class="intro">Hi, I'm</p>
+      <h1>Afam Obanor<span>.</span></h1>
+      <p>Electrical and Computer Engineering</p>
+      <a class="button" href="#one">Learn More <i class="fas fa-arrow-down"></i></a>
+    </header>
+    <section id="one">
+      <h2><i class="fas fa-graduation-cap"></i>Education</h2>
+      <div>
+        <h3>BSc in Electrical and Computer Engineering</h3>
+        <p class="grade"><strong>GPA 3.20</strong> Upper Second Class</p>
+        <ul class="honors" aria-label="Honors">
+          <li><i class="fas fa-award" aria-hidden="true"></i>UWI Guild Diamond Jubilee Scholarship</li>
+          <li><i class="fas fa-award" aria-hidden="true"></i>Republic Bank E-Free Bursary Awardee</li>
+        </ul>
+      </div>
+    </section>
+    <section id="three">
+      <h2><i class="fas fa-layer-group"></i>Projects</h2>
+      <article id="uwi-tms" aria-labelledby="tms-title">
+        <div>
+          <span class="eyebrow">Final year capstone</span>
+          <h3 id="tms-title">UWI TMS System</h3>
+          <p>Students can track campus shuttles on a map, check active routes and see alerts for delays, arrivals and breakdowns.</p>
+          <p>A Raspberry Pi Zero W sends GPS positions and driver updates to Firebase. Operators can locate vehicles on a map and send alerts to riders.</p>
+        </div>
+        <div class="demo">
+          <video controls playsinline preload="none" aria-label="UWI TMS shuttle tracking demonstration" poster="images/Final%20Year%20Project/prototype-coax.jpg" src="images/FinalPresentation.mp4"></video>
+          <button hidden type="button"><i class="fas fa-play"></i> Watch demo · 2:23</button>
+        </div>
+        <div class="tour">
+          <details name="tms-tour" open>
+            <summary>System design</summary>
+            <div class="gallery">
+              <a href="images/Final%20Year%20Project/architecture.png"><img loading="lazy" src="images/Final%20Year%20Project/architecture.png" alt="How GPS data and driver updates reach the rider and operator apps through Firebase">Architecture</a>
+              <a href="images/Final%20Year%20Project/Hardware.png"><img loading="lazy" src="images/Final%20Year%20Project/Hardware.png" alt="Raspberry Pi connections to the GPS receiver, buttons and power supply">Wiring</a>
+              <a href="images/Final%20Year%20Project/prototype-coax.jpg"><img loading="lazy" src="images/Final%20Year%20Project/prototype-coax.jpg" alt="GPS antenna connected to the main enclosure by a coaxial cable, with a separate two-button control box">Prototype</a>
+            </div>
+          </details>
+          <details name="tms-tour">
+            <summary>Operator dashboard</summary>
+            <div class="gallery">
+              <a href="images/Final%20Year%20Project/vehicles.png"><img loading="lazy" src="images/Final%20Year%20Project/vehicles.png" alt="Active and parked shuttles alongside their routes and locations">Fleet map</a>
+              <a href="images/Final%20Year%20Project/operator-overview.png"><img loading="lazy" src="images/Final%20Year%20Project/operator-overview.png" alt="Selected shuttle with route, speed and location details">Vehicle details</a>
+              <a href="images/Final%20Year%20Project/operator-alerts.png"><img loading="lazy" src="images/Final%20Year%20Project/operator-alerts.png" alt="Alert history and controls for sending a vehicle update">Send alerts</a>
+            </div>
+          </details>
+          <details name="tms-tour">
+            <summary>Rider app</summary>
+            <div class="gallery">
+              <a href="images/Final%20Year%20Project/IOSapp.png"><img loading="lazy" src="images/Final%20Year%20Project/IOSapp.png" alt="Active shuttles and recent service updates">Home</a>
+              <a href="images/Final%20Year%20Project/routes.png"><img loading="lazy" src="images/Final%20Year%20Project/routes.png" alt="Campus shuttle routes, stops and operating hours">Routes</a>
+              <a href="images/Final%20Year%20Project/rider-alerts.png"><img loading="lazy" src="images/Final%20Year%20Project/rider-alerts.png" alt="Arrival times, delays and breakdown notifications">Alerts</a>
+              <a href="images/Final%20Year%20Project/settings.png"><img loading="lazy" src="images/Final%20Year%20Project/settings.png" alt="Location sharing, account information and support">Settings</a>
+            </div>
+          </details>
+        </div>
+      </article>
+      <dialog aria-labelledby="image-caption">
+        <form method="dialog"><button aria-label="Close image">×</button></form>
+        <img alt="">
+        <div class="viewer-controls">
+          <button type="button" aria-label="Previous image">←</button>
+          <div id="image-caption" aria-live="polite"></div>
+          <button type="button" aria-label="Next image">→</button>
+        </div>
+      </dialog>
+      <div class="grid">
+        <article>
+          <video aria-label="Quadcopter trajectory tracking demonstration" playsinline autoplay loop muted controls src="images/WP1.mp4"></video>
+          <h3>Quadcopter Flight Controller</h3>
+          <p>Developed a Linear Quadratic Regulator (LQR) controller for quadcopter trajectory tracking.</p>
+        </article>
+        <article>
+          <img src="images/tankfull.gif" alt="Tank-Full water level monitoring app demo">
+          <h3>Tank-Full</h3>
+          <p>A cross-platform app for remotely monitoring water levels in a tank.</p>
+          <a href="https://github.com/Night-Fury2-0/tank_full_app"><i class="fab fa-github"></i> GitHub ↗</a>
+        </article>
+        <article>
+          <video aria-label="Frequency counter demonstration" playsinline autoplay loop muted controls src="images/FrequencyCounter.mp4"></video>
+          <h3>Frequency Counter</h3>
+          <p>Designed and deployed a frequency counter using Xilinx Vivado and the Basys 3 Artix-7 FPGA.</p>
+        </article>
+      </div>
+    </section>
+    <section id="four">
+      <h2><i class="fas fa-briefcase"></i>Experience</h2>
+      <dl>
+        <div>
+          <dt>PBS Technologies</dt>
+          <dd>NOC Engineer</dd>
+          <dd class="summary"><small>Feb 2025 – Present · Port of Spain, Trinidad</small></dd>
+          <dd class="summary">Provide Tier 2 and 3 Microsoft 365 and Azure AD support for 10,000+ users and monitor data center, SCADA and radio networks across onshore and offshore sites.</dd>
+        </div>
+        <div>
+          <dt>Ministry of Works</dt>
+          <dd>Co-op Intern</dd>
+          <dd class="summary">Applied engineering coursework to public works projects during a co-op placement.</dd>
+        </div>
+        <div>
+          <dt>Ministry of Digital Transformation</dt>
+          <dd>ICT Services Intern</dd>
+          <dd class="summary"><small>Jun 2024 – Oct 2024 · Port of Spain, Trinidad</small></dd>
+          <dd class="summary">Deployed Linux, Moodle and directory services and supported ministry-wide infrastructure and data migration.</dd>
+        </div>
+        <div>
+          <dt>Tobago Regional Health Authority</dt>
+          <dd>Engineering Services Intern</dd>
+          <dd class="summary"><small>Jul 2023 – Aug 2023 · Trinidad</small></dd>
+          <dd class="summary">Installed, calibrated and repaired electrical equipment, helped schedule preventive maintenance and supported EST 2/3 fire safety systems.</dd>
+        </div>
+        <div>
+          <dt>CKG Training &amp; Consulting</dt>
+          <dd>IT Consultant</dd>
+          <dd class="summary">Advised the team remotely on software and day-to-day IT issues.</dd>
+        </div>
+        <div>
+          <dt>Caribbean Airlines</dt>
+          <dd>Intern</dd>
+          <dd class="summary">Worked alongside airline staff to learn how teams coordinate daily operations.</dd>
+        </div>
+      </dl>
+    </section>
+  </main>
+  <footer id="footer">
+    <a href="https://www.linkedin.com/in/afamobanor/">LinkedIn ↗</a>
+    <a href="https://github.com/afamobanor">GitHub ↗</a>
+  </footer>
+  <script>
+    const viewer = document.querySelector('dialog');
+    const photos = [...document.querySelectorAll('.gallery a')];
+    let currentPhoto = 0;
+    function showPhoto(index) {
+      currentPhoto = (index + photos.length) % photos.length;
+      const link = photos[currentPhoto];
+      viewer.querySelector('img').src = link.href;
+      document.getElementById('image-caption').textContent =
+        `${currentPhoto + 1} / ${photos.length} · ${link.querySelector('img').alt}`;
+    }
+    photos.forEach((link, index) => {
+      link.addEventListener('click', event => {
+        if (!viewer.showModal || event.metaKey || event.ctrlKey || event.shiftKey) return;
+        event.preventDefault();
+        showPhoto(index);
+        viewer.showModal();
+      });
+    });
+    const [previous, next] = viewer.querySelectorAll('.viewer-controls button');
+    previous.onclick = () => showPhoto(currentPhoto - 1);
+    next.onclick = () => showPhoto(currentPhoto + 1);
+    viewer.addEventListener('keydown', event => {
+      if (event.key === 'ArrowLeft') previous.click();
+      if (event.key === 'ArrowRight') next.click();
+    });
+    viewer.addEventListener('click', event => {
+      if (event.target === viewer) viewer.close();
+    });
+    const demo = document.querySelector('.demo video');
+    const play = document.querySelector('.demo button');
+    play.hidden = false;
+    demo.controls = false;
+    play.addEventListener('click', () => {
+      play.hidden = true;
+      demo.controls = true;
+      demo.focus();
+      demo.play().catch(() => { play.hidden = false; });
+    });
 
-		<!-- Header -->
-			<section id="header">
-				<div class="inner">
-					<h1>Hi, I'm <strong>Afam Obanor</strong> <br /> Electrical and Computer Engineering<br />
-					 </h1>
-					<ul class="actions special">
-						<li><a href="#one" class="button scrolly">Learn More</a></li>
-					</ul>
-				</div>
-			</section>
-
-		<!-- One -->
-			<section id="one" class="main style1">
-				<div class="container">
-					<div class="row gtr-150">
-						<div class="col-12 col-12-medium">
-							<header>
-								<h2 style="text-align:center"> Education </h2>
-								<hr style="margin: 0 auto"  width="10%">
-							</header>
-							<p style="text-align:center"> <br /> BSc in Electrical and Computer Engineering <br />  <br />  UWI Guild Diamond Jubilee Scholarship Awardee
-							<br /> 
-							</p>
-						</div>
-					</div>
-				</div>
-			</section>
-
-		<!-- Three -->
-			<section id="three" class="main style1 special">
-				<div class="container">
-					<header class="center">
-						<h2 style="text-align:center"> Projects </h2>
-							<hr style="margin: 0 auto"  width="10%">
-							<h2 style="text-align:center">  </h2>
-					</header>
-					
-					<div class="row gtr-150">
-						<div class="col-12 col-12-medium">
-							<h3>Quadcopter Flight Controller </h3>
-							<p> Developed an LQR (Linear Quadratic Regulator) controller for quadcopter trajectory tracking</p>
-							<video id="FrequencyCounter.mp4" playsinline autoplay loop muted height="200"> 
-								<source src="images/WP1.mp4" >
-							Your browser does not support the video tag.
-							</video>
-							<p> </p>>
-		
-						</div>
-
-						<div class="col-12 col-12-medium">
-							<h3>Tank-Full</h3>
-							<p>A cross-platfrom remote water tank measuring system application </p>
-							<img src="images/tankfull.gif" alt=""  width="200"/></span>
-							<ul class="actions special">
-								<li><a href="https://github.com/Night-Fury2-0/tank_full_app" class="button">GitHub</a></li>
-							</ul>
-						</div>
-
-						<div class="col-12 col-12-medium">
-							<h3>Frequency Counter</h3>
-							<p>Design and Deploy a Frequency Counter using Xilinx Vivado and the Basys 3 Artix-7 FPGA. </p>
-							<video id="FrequencyCounter.mp4" playsinline autoplay loop muted height="200"> 
-								<source src="images/FrequencyCounter.mp4" >
-							Your browser does not support the video tag.
-							</video>
-							<p> </p>
-							
-						</div>
-						
-					</div>
-				</div>
-			</section>
-
-		<!-- Four -->
-			<section id="four" class="main style2 special">
-				<div class="container">
-					<header class="major">
-						<h2>Experience </h2>
-					</header>
-					<p>PBS Technologies NOC Engineer</p>
-					<p>Ministry of Digital Transformation Intern</p>
-					<p>Tobago Regional Health Authority Engineering Intern</p>
-					<p>CKG Training & Consulting IT Consultant</p>
-					<p>Caribbean Airlines Intern</p>
-				
-					
-					
-				</div>
-			</section>
-
-		
-
-		<!-- Footer -->
-			<section id="footer">
-				<ul class="icons">
-					<li><a href="https://www.linkedin.com/in/afamobanor/" class="icon brands alt fa-linkedin"><span class="label">Linkedin</span></a></li>
-					<li><a href="https://github.com/afamobanor" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
-					
-				</ul>
-			</section>
-
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-
-	</body>
+    const wave = document.querySelector('header svg g');
+    for (let i = 0; i < 54; i++) {
+      const line = document.createElementNS(wave.namespaceURI, 'path');
+      line.setAttribute('d', `M0 ${280+i*2} C220 ${450-i*6} 235 ${-110+i*10} 390 ${180+i*3} S590 ${540-i*11} 730 ${100+i*4}`);
+      line.setAttribute('opacity', 0.4 + i / 100);
+      wave.append(line);
+    }
+  </script>
+</body>
 </html>
